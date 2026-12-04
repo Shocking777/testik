@@ -1,0 +1,8 @@
+{
+  "name": "yakutia-supply-map",
+  "private": true,
+  "scripts": {
+    "dev": "python app.py",
+    "check": "node --check web/app.js && python -m unittest discover -s tests -v"
+  }
+}
